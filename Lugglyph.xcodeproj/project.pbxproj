@@ -1,0 +1,360 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		59D5FAA5C337B2F8F7189C9E /* libPods-Lugglyph.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22419B246B3FF396DBED3D4B /* libPods-Lugglyph.a */; };
+		B00000000000000000000000 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000000 /* Assets.xcassets */; };
+		B00000000000000000000001 /* destinations.json in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000001 /* destinations.json */; };
+		B00000000000000000000002 /* Fonts/BebasNeue-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000002 /* Fonts/BebasNeue-Regular.ttf */; };
+		B00000000000000000000003 /* Fonts/CaveatBrush-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000003 /* Fonts/CaveatBrush-Regular.ttf */; };
+		B00000000000000000000004 /* Fonts/Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000004 /* Fonts/Poppins-Bold.ttf */; };
+		B00000000000000000000005 /* Fonts/Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000005 /* Fonts/Poppins-Medium.ttf */; };
+		B00000000000000000000006 /* Fonts/Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000006 /* Fonts/Poppins-Regular.ttf */; };
+		B00000000000000000000007 /* Fonts/Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000007 /* Fonts/Poppins-SemiBold.ttf */; };
+		B00000000000000000000008 /* Fonts/bebasneue-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000008 /* Fonts/bebasneue-OFL.txt */; };
+		B00000000000000000000009 /* Fonts/caveatbrush-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000009 /* Fonts/caveatbrush-OFL.txt */; };
+		B00000000000000000000010 /* Fonts/poppins-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000010 /* Fonts/poppins-OFL.txt */; };
+		B00000000000000000000011 /* Fonts/PlaypenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000011 /* Fonts/PlaypenSans-Bold.ttf */; };
+		B00000000000000000000012 /* Fonts/playpensans-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000012 /* Fonts/playpensans-OFL.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		100000000000000000000003 /* Lugglyph.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Lugglyph.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		100000000000000000000016 /* Lugglyph.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Lugglyph.storekit; sourceTree = "<group>"; };
+		100000000000000000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		22419B246B3FF396DBED3D4B /* libPods-Lugglyph.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Lugglyph.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A141FCDC2C3B88F98B2DC1F0 /* Pods-Lugglyph.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Lugglyph.debug.xcconfig"; path = "Target Support Files/Pods-Lugglyph/Pods-Lugglyph.debug.xcconfig"; sourceTree = "<group>"; };
+		C347818557BCAD62AB597EF9 /* Pods-Lugglyph.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Lugglyph.release.xcconfig"; path = "Target Support Files/Pods-Lugglyph/Pods-Lugglyph.release.xcconfig"; sourceTree = "<group>"; };
+		R00000000000000000000000 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		R00000000000000000000001 /* destinations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = destinations.json; sourceTree = "<group>"; };
+		R00000000000000000000002 /* Fonts/BebasNeue-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/BebasNeue-Regular.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000003 /* Fonts/CaveatBrush-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/CaveatBrush-Regular.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000004 /* Fonts/Poppins-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000005 /* Fonts/Poppins-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000006 /* Fonts/Poppins-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000007 /* Fonts/Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000008 /* Fonts/bebasneue-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/bebasneue-OFL.txt"; sourceTree = "<group>"; };
+		R00000000000000000000009 /* Fonts/caveatbrush-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/caveatbrush-OFL.txt"; sourceTree = "<group>"; };
+		R00000000000000000000010 /* Fonts/poppins-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/poppins-OFL.txt"; sourceTree = "<group>"; };
+		R00000000000000000000011 /* Fonts/PlaypenSans-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/PlaypenSans-Bold.ttf"; sourceTree = "<group>"; };
+		R00000000000000000000012 /* Fonts/playpensans-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Fonts/playpensans-OFL.txt"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F00000000000000000000000 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App; sourceTree = "<group>"; };
+		F00000000000000000000001 /* Components */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Components; sourceTree = "<group>"; };
+		F00000000000000000000002 /* DesignSystem */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = DesignSystem; sourceTree = "<group>"; };
+		F00000000000000000000003 /* Domain */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Domain; sourceTree = "<group>"; };
+		F00000000000000000000004 /* Features */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Features; sourceTree = "<group>"; };
+		F00000000000000000000005 /* Models */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Models; sourceTree = "<group>"; };
+		F00000000000000000000006 /* Navigation */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Navigation; sourceTree = "<group>"; };
+		F00000000000000000000007 /* Services */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Services; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		100000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59D5FAA5C337B2F8F7189C9E /* libPods-Lugglyph.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000000 /* App */,
+				F00000000000000000000001 /* Components */,
+				F00000000000000000000002 /* DesignSystem */,
+				F00000000000000000000003 /* Domain */,
+				F00000000000000000000004 /* Features */,
+				F00000000000000000000005 /* Models */,
+				F00000000000000000000006 /* Navigation */,
+				F00000000000000000000007 /* Services */,
+				100000000000000000000006 /* Resources */,
+				100000000000000000000016 /* Lugglyph.storekit */,
+				100000000000000000000005 /* Products */,
+				F76DB9D2AB9C15728B495A38 /* Pods */,
+				9C9A5D66A6496D77C513B8B2 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000003 /* Lugglyph.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		100000000000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				R00000000000000000000000 /* Assets.xcassets */,
+				R00000000000000000000001 /* destinations.json */,
+				R00000000000000000000002 /* Fonts/BebasNeue-Regular.ttf */,
+				R00000000000000000000003 /* Fonts/CaveatBrush-Regular.ttf */,
+				R00000000000000000000004 /* Fonts/Poppins-Bold.ttf */,
+				R00000000000000000000005 /* Fonts/Poppins-Medium.ttf */,
+				R00000000000000000000006 /* Fonts/Poppins-Regular.ttf */,
+				R00000000000000000000007 /* Fonts/Poppins-SemiBold.ttf */,
+				R00000000000000000000008 /* Fonts/bebasneue-OFL.txt */,
+				R00000000000000000000009 /* Fonts/caveatbrush-OFL.txt */,
+				R00000000000000000000010 /* Fonts/poppins-OFL.txt */,
+				R00000000000000000000011 /* Fonts/PlaypenSans-Bold.ttf */,
+				R00000000000000000000012 /* Fonts/playpensans-OFL.txt */,
+				100000000000000000000017 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9C9A5D66A6496D77C513B8B2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				22419B246B3FF396DBED3D4B /* libPods-Lugglyph.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F76DB9D2AB9C15728B495A38 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A141FCDC2C3B88F98B2DC1F0 /* Pods-Lugglyph.debug.xcconfig */,
+				C347818557BCAD62AB597EF9 /* Pods-Lugglyph.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000002 /* Lugglyph */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000011 /* Build configuration list for PBXNativeTarget "Lugglyph" */;
+			buildPhases = (
+				230D2BB77F90058D2383FB92 /* [CP] Check Pods Manifest.lock */,
+				100000000000000000000007 /* Sources */,
+				100000000000000000000008 /* Frameworks */,
+				100000000000000000000009 /* Resources */,
+				6059EF0BB480E24637C44A25 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F00000000000000000000000 /* App */,
+				F00000000000000000000001 /* Components */,
+				F00000000000000000000002 /* DesignSystem */,
+				F00000000000000000000003 /* Domain */,
+				F00000000000000000000004 /* Features */,
+				F00000000000000000000005 /* Models */,
+				F00000000000000000000006 /* Navigation */,
+				F00000000000000000000007 /* Services */,
+			);
+			name = Lugglyph;
+			productName = Lugglyph;
+			productReference = 100000000000000000000003 /* Lugglyph.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 100000000000000000000010 /* Build configuration list for PBXProject "Lugglyph" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 100000000000000000000004;
+			productRefGroup = 100000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				100000000000000000000002 /* Lugglyph */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		100000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000000 /* Assets.xcassets in Resources */,
+				B00000000000000000000001 /* destinations.json in Resources */,
+				B00000000000000000000002 /* Fonts/BebasNeue-Regular.ttf in Resources */,
+				B00000000000000000000003 /* Fonts/CaveatBrush-Regular.ttf in Resources */,
+				B00000000000000000000004 /* Fonts/Poppins-Bold.ttf in Resources */,
+				B00000000000000000000005 /* Fonts/Poppins-Medium.ttf in Resources */,
+				B00000000000000000000006 /* Fonts/Poppins-Regular.ttf in Resources */,
+				B00000000000000000000007 /* Fonts/Poppins-SemiBold.ttf in Resources */,
+				B00000000000000000000008 /* Fonts/bebasneue-OFL.txt in Resources */,
+				B00000000000000000000009 /* Fonts/caveatbrush-OFL.txt in Resources */,
+				B00000000000000000000010 /* Fonts/poppins-OFL.txt in Resources */,
+				B00000000000000000000011 /* Fonts/PlaypenSans-Bold.ttf in Resources */,
+				B00000000000000000000012 /* Fonts/playpensans-OFL.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		230D2BB77F90058D2383FB92 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Lugglyph-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6059EF0BB480E24637C44A25 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Lugglyph/Pods-Lugglyph-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Lugglyph/Pods-Lugglyph-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Lugglyph/Pods-Lugglyph-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		100000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		100000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		100000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A141FCDC2C3B88F98B2DC1F0 /* Pods-Lugglyph.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CAWRJU67G8;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chenenmei.lugglyph;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		100000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C347818557BCAD62AB597EF9 /* Pods-Lugglyph.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CAWRJU67G8;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chenenmei.lugglyph;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000000000000000000010 /* Build configuration list for PBXProject "Lugglyph" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000000012 /* Debug */,
+				100000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		100000000000000000000011 /* Build configuration list for PBXNativeTarget "Lugglyph" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000000014 /* Debug */,
+				100000000000000000000015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 100000000000000000000001 /* Project object */;
+}

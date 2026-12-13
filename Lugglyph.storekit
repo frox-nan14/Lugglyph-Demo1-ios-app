@@ -1,0 +1,68 @@
+{
+  "identifier": "A10D0110-6777-450A-96F5-8AB897D1CA03",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "A10D0110-6777-450A-96F5-8AB897D1CA00",
+      "localizations": [],
+      "name": "Lugglyph Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "A10D0110-6777-450A-96F5-8AB897D1CA01",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Monthly access to Lugglyph Pro",
+              "displayName": "Lugglyph Pro Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.chenenmei.lugglyph.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Lugglyph Pro Monthly",
+          "subscriptionGroupID": "A10D0110-6777-450A-96F5-8AB897D1CA00",
+          "type": "RecurringSubscription",
+          "winBackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "19.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "A10D0110-6777-450A-96F5-8AB897D1CA02",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Yearly access to Lugglyph Pro",
+              "displayName": "Lugglyph Pro Yearly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.chenenmei.lugglyph.pro.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Lugglyph Pro Yearly",
+          "subscriptionGroupID": "A10D0110-6777-450A-96F5-8AB897D1CA00",
+          "type": "RecurringSubscription",
+          "winBackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}
